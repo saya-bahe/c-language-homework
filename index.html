@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>萨娅的小网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #fff7e6;
+            text-align: center;
+            padding-top: 120px;
+        }
+
+        .box {
+            background: #fff;
+            padding: 30px;
+            border-radius: 16px;
+            width: 300px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #ff88aa;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #ffb9cc;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>你好！我是萨娅</h1>
+        <p>欢迎来到我的静态网页😆</p>
+        <button id="btn">点我换颜色</button>
+    </div>
+
+    <script>
+        const btn = document.getElementById('btn');
+        btn.onclick = function(){
+        document.body.style.background = '#dcebff';
+        }
+    </script>
+</body>
+</html>
